@@ -1,0 +1,6 @@
+{
+  "name": "쑥쑥 아일랜드",
+  "description": "하교 후 스스로 해야 할 일을 완수하고 건설 자재를 모아 나만의 아름다운 섬을 꾸미는 아동용 생활 습관 형성 게임 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
